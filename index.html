@@ -63,6 +63,25 @@ button.danger{background:#612f49;color:#ffe2eb}
 #fixedModal{display:block;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:calc(14px + env(safe-area-inset-top)) 10px calc(24px + env(safe-area-inset-bottom));}
 #fixedModal .dialog{width:min(100%,620px);max-height:none;overflow:visible;margin:0 auto;touch-action:pan-y;}
 @media(max-width:600px){#fixedModal .dialog{padding:16px 14px 22px;}#fixedModal .field{margin:13px 0;}}
+
+/* Ajustes de rolagem e ações nas movimentações */
+#modal{display:block;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:calc(14px + env(safe-area-inset-top)) 10px calc(24px + env(safe-area-inset-bottom));}
+#modal .dialog{width:min(100%,620px);max-height:none;overflow:visible;margin:0 auto;touch-action:pan-y;}
+#fixedModal{display:block;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:calc(14px + env(safe-area-inset-top)) 10px calc(24px + env(safe-area-inset-bottom));}
+#fixedModal .dialog{width:min(100%,620px);max-height:none;overflow:visible;margin:0 auto;touch-action:pan-y;}
+.item{align-items:flex-start;min-width:0}
+.item>div:first-child{min-width:0;flex:1;overflow-wrap:anywhere}
+.right{display:flex;flex-direction:column;align-items:flex-end;gap:7px;min-width:0;max-width:52%}
+.right>div{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:6px}
+.right button{padding:7px 11px!important;border-radius:9px!important;background:#1c477e!important;border:1px solid #5273a4!important;color:#edf3ff!important;font-size:12px!important;font-weight:700}
+.right button[onclick*="delMove"],.right button[onclick*="removeFixed"]{background:#542c42!important;border-color:#88516b!important;color:#ffdce8!important}
+@media(max-width:420px){
+ .item{gap:8px;padding:11px}
+ .right{max-width:48%}
+ .right>div{gap:5px}
+ .right button{padding:7px 8px!important;font-size:11px!important}
+ #modal .dialog,#fixedModal .dialog{padding:16px 14px 22px}
+}
 </style></head><body><header><small>SEU CONTROLE FINANCEIRO</small><h1>Meu Financeiro <span class="green">2027</span></h1><span class="muted">Organize seu dinheiro e acompanhe seus objetivos.</span></header><div class="wrap"><div class="month"><strong>Resumo do mês</strong><input id="month" type="month" style="max-width:175px"></div>
 <section id="home" class="page active"><div class="cards"><div class="card"><span class="muted">Entradas</span><div class="big green" id="incTotal">R$ 0,00</div></div><div class="card"><span class="muted">Despesas</span><div class="big red" id="outTotal">R$ 0,00</div></div><div class="card wide"><span class="muted">Saldo do mês</span><div class="big" id="balance">R$ 0,00</div></div></div><div class="panel recommend"><div class="top"><strong>Meta recomendada para guardar</strong><span id="goalPct" class="green">0%</span></div><div class="big green" id="saveAmount">R$ 0,00</div><div class="bar"><span id="saveBar" style="width:0%"></span></div><p id="goalExplain" class="hint"></p></div><div class="actions"><button onclick="openForm('income')">＋ Receita</button><button class="secondary" onclick="openForm('expense')">－ Despesa</button></div><div class="panel"><strong>Contas fixas próximas do vencimento</strong><div id="upcoming" class="list" style="margin-top:10px"></div></div><div class="panel" style="margin-top:12px"><strong>Últimas movimentações</strong><div id="recent" class="list" style="margin-top:10px"></div></div></section>
 <section id="moves" class="page"><div class="top"><h2>Movimentações</h2><button onclick="openForm('expense')">＋ Adicionar</button></div><div class="panel"><div class="top"><strong>Contas fixas / recorrentes</strong><button class="secondary smallbtn" onclick="openFixedForm()">＋ Nova conta fixa</button></div><p class="hint">Cadastre uma vez. O aplicativo cria o lançamento mensal com o vencimento indicado.</p><div id="fixedList" class="list"></div></div><h3 class="section-title">Lançamentos do mês</h3><div class="field"><label>Filtrar</label><select id="filter"><option value="all">Todas</option><option value="income">Receitas</option><option value="expense">Despesas</option><option value="pending">Contas pendentes</option></select></div><div id="movesList" class="list"></div></section>
