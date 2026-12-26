@@ -1,0 +1,16 @@
+{
+  "name": "Meu Financeiro 2027",
+  "short_name": "Financeiro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#061b43",
+  "theme_color": "#123b83",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

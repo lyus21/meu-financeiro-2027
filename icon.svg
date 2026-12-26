@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#174b9e"/><stop offset="1" stop-color="#06183d"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe6a0"/><stop offset="1" stop-color="#d99a24"/></linearGradient>
+ <linearGradient id="wallet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24559b"/><stop offset="1" stop-color="#071b42"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="19" y="19" width="474" height="474" rx="100" fill="none" stroke="#e9b94e" stroke-width="7"/>
+<path d="M104 315c37-110 145-188 270-191" fill="none" stroke="#eab94f" stroke-width="13" stroke-linecap="round" opacity=".9"/>
+<path d="M335 85l72 35-65 50 8-37-15-48z" fill="url(#gold)"/>
+<g fill="url(#gold)" stroke="#ffdf8b" stroke-width="4">
+ <rect x="127" y="258" width="53" height="79" rx="9"/>
+ <rect x="197" y="220" width="53" height="117" rx="9"/>
+ <rect x="267" y="180" width="53" height="157" rx="9"/>
+</g>
+<ellipse cx="254" cy="400" rx="154" ry="22" fill="#000" opacity=".3" filter="url(#shadow)"/>
+<path d="M104 314h270a39 39 0 0 1 39 39v69a40 40 0 0 1-40 40H137a40 40 0 0 1-40-40v-68a40 40 0 0 1 7-40z" fill="url(#wallet)" stroke="url(#gold)" stroke-width="10"/>
+<path d="M103 337h277a20 20 0 0 1 20 20v18H101z" fill="#0b2a5c" stroke="#f4cf77" stroke-width="5"/>
+<path d="M343 352h79v74h-79a27 27 0 0 1-27-27v-20a27 27 0 0 1 27-27z" fill="#123b79" stroke="#f3ca6b" stroke-width="7"/>
+<circle cx="355" cy="389" r="10" fill="#f4d27c"/>
+<path d="M203 380h48c25 0 40 13 40 33 0 18-13 30-32 34v17h-21v-16h-39v-22h51c11 0 18-4 18-12s-7-12-18-12h-47z" fill="url(#gold)" opacity="0"/>
+<text x="222" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="108" font-weight="700" fill="url(#gold)" stroke="#f7d889" stroke-width="2">$</text>
+</svg>
